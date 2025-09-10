@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d3b85;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #0d3b85;
+      position: relative;
+    }
+    
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      transition: max-height 0.3s ease-in-out;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .btn {
+      background: #1da1f2;
+      padding: 8px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+
+    .menu-toggle {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+      color: white;
+    }
+
+    
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 60px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 50%;
+      min-width: 300px;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .btn-primary {
+      background: #1da1f2;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: white;
+      margin-right: 10px;
+      display: inline-block;
+    }
+
+    .btn-outline {
+      border: 2px solid #1da1f2;
+      padding: 10px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #1da1f2;
+      display: inline-block;
+    }
+
+    .hero img {
+      width: 350px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #16213e;
+      padding: 40px 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      color: black;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      text-align: center;
+    }
+
+    .card h3 {
+      margin: 15px 0;
+    }
+
+    
+    @media (max-width: 768px) {
+      nav {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 100%;
+        background: #0d3b85;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+        max-height: 0; /* hidden by default */
+       
+      }
+
+      nav a {
+        margin: 15px 0;
+        display: block;
+      }
+
+      nav.active {
+        max-height: 300px; /* show menu */
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        max-width: 100%;
+      }
+    }
+    @media (max-width: 400px)
+    {
+        nav{
+            margin-right: 70px;
+            position: fixed;
+        }
+        
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">BrandName</div>
+    <nav id="navMenu">
+      <a href="#">Home</a>
+      <a href="#">Product</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+      <a href="#">Login</a>
+      <a href="#" class="btn">JOIN US</a>
+    </nav>
+    <div class="menu-toggle" id="menuToggle">&#9776;</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p>Online training</p>
+      <h1>In-depth, demanding courses</h1>
+      <h1>demanding courses</h1>
+      <p>We know how large objects will act, but things on a small scale.</p>
+      <p>but things on a small scale.</p>
+      <a href="#" class="btn-primary">Get Quote Now</a>
+      <a href="#" class="btn-outline">Learn More</a>
+    </div>
+    <div>
+      <img src="1000469695.jpg" alt="Student">
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>Training Courses</h3>
+      <p>The gradual accumulation of information about atomic and small-scale behaviour...</p>
+    </div>
+    <div class="card">
+      <h3>Evaluation Time</h3>
+      <p>The gradual accumulation of information about atomic and small-scale behaviour...</p>
+    </div>
+    <div class="card">
+      <h3>Flexible Schedule</h3>
+      <p>Learn anytime at your own pace with full lifetime access...</p>
+    </div>
+  </section>
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  </script>
+  
+
+</body>
+</html>
